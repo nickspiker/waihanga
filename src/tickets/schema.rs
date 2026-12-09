@@ -3,7 +3,7 @@
 //! Each ticket is stored as a single VSF file containing one `ticket`
 //! section. A sibling `index.vsf` holds a `ticket_index` section listing all tickets by id, title, status, and updated_at for fast listing without parsing every ticket.
 //!
-//! Party identity is a 32-byte `VsfType::hP` (Photon handle proof) —
+//! Party identity is a 32-byte `VsfType::hP` (Photon handle proof):
 //! derivable from a handle via `vsf::handle::handle_to_public_id`.
 
 use vsf::schema::{SectionSchema, TypeConstraint};

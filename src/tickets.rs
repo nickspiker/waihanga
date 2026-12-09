@@ -12,7 +12,7 @@ pub mod schema;
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub struct TicketId(pub u32);
 
-/// 32-byte party identity. Opaque to this crate — callers choose how to derive it (e.g. BLAKE3 of a handle, VSF `hP` Photon handle proof, or any other 32-byte scheme). Maps cleanly to `vsf::VsfType::hP` when the
+/// 32-byte party identity. Opaque to this crate: callers choose how to derive it (e.g. BLAKE3 of a handle, VSF `hP` Photon handle proof, or any other 32-byte scheme). Maps cleanly to `vsf::VsfType::hP` when the
 /// `vsf-schema` feature is enabled.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub struct PartyId(pub [u8; 32]);

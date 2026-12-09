@@ -1,6 +1,6 @@
 //! LLM provider abstraction. WIP.
 //!
-//! Today this module only contains the minimum needed to prove a connection to Anthropic works. No trait, no abstraction — that arrives with ticket 0003.
+//! Today this module only contains the minimum needed to prove a connection to Anthropic works. No trait, no abstraction: that arrives with ticket 0003.
 
 pub mod anthropic {
     use anyhow::{anyhow, Context, Result};

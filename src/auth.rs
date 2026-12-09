@@ -8,7 +8,7 @@ use anyhow::{anyhow, Result};
 
 /// Load the API key for a named provider from its env var.
 ///
-/// The env var name is `{PROVIDER}_API_KEY` with the provider name uppercased — e.g. `anthropic` → `ANTHROPIC_API_KEY`.
+/// The env var name is `{PROVIDER}_API_KEY` with the provider name uppercased, e.g. `anthropic` → `ANTHROPIC_API_KEY`.
 pub fn api_key(provider: &str) -> Result<String> {
     let var = format!("{}_API_KEY", provider.to_uppercase());
     std::env::var(&var).map_err(|_| anyhow!("{} is not set", var))
